@@ -1,3 +1,2 @@
-# Git Workflow & Repo Health Analyzer
-
-Practice repository for git fundamentals and automated commit history scoring.
+# Practice Project
+Learning Git workflows and branches.
