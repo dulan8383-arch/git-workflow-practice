@@ -1,3 +1,3 @@
 # Git Workflow & Repo Health Analyzer
 
-Practice repository demonstrating branching, merging, conflict resolution, and commit history analysis.
+Repository built to practice git branches, merge conflicts, and repo health metrics.
